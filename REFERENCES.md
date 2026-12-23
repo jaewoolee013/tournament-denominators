@@ -10,7 +10,9 @@ Their work introduces the incentive model and asks about existence at the thresh
 
 ## 2. Random deletion and top-cycle support
 
-Adam Benenson (2026). [*Random deletion and the limits of collusion in round-robin tournaments*](https://github.com/abenenson/tournament-collusion/blob/main/paper/tournament-collusion.pdf). See the [formalization](https://github.com/abenenson/tournament-collusion) and its [Grid](https://github.com/abenenson/tournament-collusion/blob/main/TournamentCollusion/Grid.lean) and [OrbitGrid](https://github.com/abenenson/tournament-collusion/blob/main/TournamentCollusion/OrbitGrid.lean) modules.
+Adam Benenson (2026). *Random deletion and the limits of collusion in round-robin tournaments*. Zenodo preprint, version 1.0.0, 15 December 2026. [doi.org/10.5281/zenodo.25224237](https://doi.org/10.5281/zenodo.25224237).
+
+See the [Lean formalization](https://github.com/abenenson/tournament-collusion) and its [Grid](https://github.com/abenenson/tournament-collusion/blob/main/TournamentCollusion/Grid.lean) and [OrbitGrid](https://github.com/abenenson/tournament-collusion/blob/main/TournamentCollusion/OrbitGrid.lean) modules.
 
 Random deletion settles the existence question. It also has top-cycle support and a separate factor of 3/2 on the pair's combined winning probability. The least-common-multiple obstruction for anonymous top-cycle-consistent rules uses a support restriction our optimization omits. Our 6n construction can put positive mass outside the top cycle. The example in [Examples.lean](JL01/Examples.lean) also shows why one must specify which incentive bound is being optimized.
 

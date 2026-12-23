@@ -21,3 +21,14 @@ preferred-citation:
       given-names: "Jaewoo"
   year: 2026
   notes: "Working note v1 with Lean 4 proofs. See the accompanying repository for the exact revision."
+references:
+  - type: unpublished
+    title: "Random deletion and the limits of collusion in round-robin tournaments"
+    authors:
+      - family-names: "Benenson"
+        given-names: "Adam"
+    year: 2026
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25224237"
+    url: "https://doi.org/10.5281/zenodo.25224237"
+    notes: "Zenodo preprint."

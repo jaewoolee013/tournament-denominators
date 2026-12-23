@@ -1,6 +1,6 @@
 # A sharp denominator bound for tournament rules
 
-Working draft v1 • 23 December 2026 • Jaewoo Lee
+Working draft v1 • 23 December 2026 • Jaewoo Lee • Citation updated 24 December 2026.
 
 [One-page note and full coefficient table](J-Optimal-Denominator-v1.pdf) · [Prior work and credit](REFERENCES.md) · [Verification record](VERIFICATION.md) · [How to cite](CITATION.cff)
 
@@ -32,7 +32,7 @@ For the lower bound, a dominant triangle forces 3 to divide D, while rotation of
 
 See the [annotated references](REFERENCES.md) for the original question, the prior existence theorem and a prior linear construction.
 
-The one-match convention follows the prose of [Pennock, Schvartzman and Xue, Definitions 7 and 10](https://arxiv.org/abs/2408.10346). [Benenson’s random deletion](https://github.com/abenenson/tournament-collusion) resolves the existence question and also guarantees top-cycle consistency and a 3/2 bound on the pair's combined probability ratio. The present optimization does not impose these extra restrictions. A circular seven-team tournament dominating an eighth team gives that last team 1/8 under the general rule. The example in `JL01/Examples.lean` has a pair sum changing from 3/36 to 5/36. Neither example proves impossibility for other rules. The grid result for anonymous top-cycle-consistent rules addresses a different class.
+The one-match convention follows the prose of [Pennock, Schvartzman and Xue, Definitions 7 and 10](https://arxiv.org/abs/2408.10346). [Benenson’s random deletion rule](https://doi.org/10.5281/zenodo.25224237) resolves the existence question and also guarantees top-cycle consistency and a 3/2 bound on the pair's combined probability ratio. The present optimization does not impose these extra restrictions. A circular seven-team tournament dominating an eighth team gives that last team 1/8 under the general rule. The example in `JL01/Examples.lean` has a pair sum changing from 3/36 to 5/36. Neither example proves impossibility for other rules. The grid result for anonymous top-cycle-consistent rules addresses a different class.
 
 The [Boundless Research report, CS-J-MECH-0051](https://github.com/BoundlessResearch/OpenProblems/blob/2b3429308194236845c91fe4fafbd038af2f0b33/preprints/CS-J-MECH-0051-Condorcet-Consistent-Monotone-Pairwise-Non-Manipulable-Tournament-Rule-December-21-2026/build/source/main.tex) credits [ShaoweiWangGZHU](https://github.com/BoundlessResearch/OpenProblems/pull/88) for the solution and displays a denominator of 7332n for n ≥ 3. This figure describes its construction and need not be reduced. The contribution claimed here concerns the uniform optimum across the specified class of rules. Priority and peer review remain separate questions.
 
@@ -58,6 +58,10 @@ python3 scripts/seven.py
 ```
 
 They test the actual vectors and every labeled flip up to six teams, enumerate local patterns by partitioning external losses, and use constraint propagation to exclude small denominators. Surviving constraint propagation alone does not prove existence. The last command additionally checks every labeled seven-team tournament for the uniform rule. The Python tests are cross-checks.
+
+## Acknowledgment
+
+I thank Adam Benenson for suggesting the optimal denominator question and for pointing out that, for odd n > 1 with 3 ∤ n, every feasible denominator is divisible by 3n.
 
 ## Contributions and status
 
