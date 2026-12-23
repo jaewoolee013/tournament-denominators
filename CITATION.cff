@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the research note and specify the release or commit used to verify the proofs."
+type: software
+title: "A sharp denominator bound for tournament rules"
+authors:
+  - family-names: "Lee"
+    given-names: "Jaewoo"
+version: "1.0.0"
+abstract: "Lean 4 proofs of a sharp uniform denominator bound for anonymous, Condorcet-consistent, monotone tournament rules with two-way 2-NM at lambda = 1 under a single head-to-head flip."
+keywords:
+  - tournament rules
+  - mechanism design
+  - social choice
+  - formal verification
+  - Lean 4
+preferred-citation:
+  type: unpublished
+  title: "A sharp denominator bound for tournament rules"
+  authors:
+    - family-names: "Lee"
+      given-names: "Jaewoo"
+  year: 2026
+  notes: "Working note v1 with Lean 4 proofs. See the accompanying repository for the exact revision."

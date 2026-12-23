@@ -1,0 +1,11 @@
+.lake/
+replay/
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.export
+*.log
+.DS_Store
+._*
+.env
