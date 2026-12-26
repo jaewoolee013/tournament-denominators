@@ -1,0 +1,21 @@
+name = "JL01"
+version = "0.1.0"
+defaultTargets = ["JR05", "Bridge"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.0"
+
+[[lean_lib]]
+name = "JL01"
+globs = ["JL01.+"]
+
+[[lean_lib]]
+name = "JR05"
+
+[[lean_lib]]
+name = "Spec"
+
+[[lean_lib]]
+name = "Bridge"
